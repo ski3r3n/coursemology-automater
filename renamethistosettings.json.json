@@ -1,0 +1,36 @@
+{
+  "people": [
+    "Billy Bob",
+    "Dilly Dob",
+    "Silly Billy",
+    "Willy Nilly",
+    "John Doe"
+  ],
+  "learningactivity": "Assignment - [P06] Iteration 2",
+  "mouselocations": {
+    "learningactivites": {
+      "x": 458,
+      "y": 326
+    },
+    "filtername":
+    {
+      "x": 1370,
+      "y": 326
+    },
+    "applyfilter":
+    {
+      "x": 258,
+      "y": 380
+    },
+    "viewbutton":
+    {
+      "x": 1454,
+      "y": 477
+    },
+    "buttonpretab":
+    {
+      "x": 862,
+      "y": 462
+    }
+  }
+}
